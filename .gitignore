@@ -1,3 +1,4 @@
 checkpoints/
 checkpoints_baseline_v1/
 src/checkpoints/
+*.mp4
